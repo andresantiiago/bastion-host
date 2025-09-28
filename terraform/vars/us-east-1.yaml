@@ -2,8 +2,8 @@ tags:
   region: us-east-1
   purpose: bastion
 
-ami: ami-09e6f87a47903347c # amazon-linux-2023
-size: t2.micro
+instance:
+  instance_type: t2.micro
 
 vpc:
   cidr: 10.0.0.0/23

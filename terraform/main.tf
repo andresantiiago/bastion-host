@@ -1,12 +1,12 @@
 locals {
-    vars = yamldecode(file("${path.module}/vars/${terraform.workspace}.yaml"))
+  vars = yamldecode(file("${path.module}/vars/${terraform.workspace}.yaml"))
 }
 
 provider "aws" {
   region = local.vars.tags.region
 }
 
-# # Backend comentado para evitar custo fora do free tier
+# # Block do backend em s3 comentado para evitar gastos fora do free tier
 # terraform {
 #     backend "s3" {
 #         bucket         = "terraform_state-bucket"
